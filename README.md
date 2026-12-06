@@ -30,8 +30,9 @@ The site loads these files from Cloudflare Pages, which deploys this repository'
 
 ### Rivals of Aether II
 
-- Renders (`main/`): the in-game render of each skin, from the "Costumes" pack of [StreamHelperAssets](https://github.com/joaorb64/StreamHelperAssets) (`games/roa2`), which was extracted from the [Dragdown wiki](https://dragdown.wiki/wiki/Rivals_of_Aether_II). One alt per skin family (Default, Retro, Abyss, ...), in the pack's order; the recolours of each skin are left out. Transparent border trimmed.
+- Renders (`main/`), alt 0: the official 3D render of each character from the "Character Renders" folder of the [Rivals 2 press kit](https://www.rivals2.com/presskit) (`<Name>-3D.png`; `Loxodont-3D_1` and `Orcane-3D_2` of the two each has), with the transparent border trimmed and the longest edge capped at 1400px.
+- Renders (`main/`), alt 1 and up: the in-game render of each other skin, from the "Costumes" pack of [StreamHelperAssets](https://github.com/joaorb64/StreamHelperAssets) (`games/roa2`), which was extracted from the [Dragdown wiki](https://dragdown.wiki/wiki/Rivals_of_Aether_II). One alt per skin family (Default, Retro, Abyss, ...), in the pack's order; the recolours of each skin are left out. Transparent border trimmed.
 - Icons (`stock/`): the game's stock icon for the character, from the same collection's base icons. It has one colour scheme, so every alt holds the same file.
-- Artwork (`art/`): the official character artwork from the Dragdown wiki (Forsburn and Gouie from StreamHelperAssets' "Artwork" pack, which has them at a higher resolution), with the transparent border trimmed and the longest edge capped at 1800px.
+- Artwork (`art/`): the official character artwork from the Dragdown wiki (Forsburn and Gouie from StreamHelperAssets' "Artwork" pack and La Reina from the press kit's `LaReina-2D.png`, which have them at a higher resolution), with the transparent border trimmed and the longest edge capped at 1800px.
 
 Super Smash Bros. characters and artwork are the property of Nintendo and their respective owners. Rivals of Aether II characters and artwork are the property of Aether Studios.
